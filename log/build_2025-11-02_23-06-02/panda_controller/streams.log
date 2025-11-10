@@ -1,0 +1,53 @@
+[0.011s] Invoking command in '/home/khushi/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/khushi/panda_ws/install/panda_controller
+[0.067s] -- The C compiler identification is GNU 13.3.0
+[0.131s] -- The CXX compiler identification is GNU 13.3.0
+[0.152s] -- Detecting C compiler ABI info
+[0.249s] -- Detecting C compiler ABI info - done
+[0.259s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.259s] -- Detecting C compile features
+[0.260s] -- Detecting C compile features - done
+[0.270s] -- Detecting CXX compiler ABI info
+[0.399s] -- Detecting CXX compiler ABI info - done
+[0.413s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.413s] -- Detecting CXX compile features
+[0.414s] -- Detecting CXX compile features - done
+[0.420s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.592s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.686s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.734s] -- Found rclpy: 7.1.5 (/opt/ros/jazzy/share/rclpy/cmake)
+[0.737s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[0.791s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.809s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.828s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.849s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.945s] -- Found trajectory_msgs: 5.3.6 (/opt/ros/jazzy/share/trajectory_msgs/cmake)
+[0.969s] -- Found control_msgs: 5.5.0 (/opt/ros/jazzy/share/control_msgs/cmake)
+[1.052s] -- Found controller_manager: 4.38.0 (/opt/ros/jazzy/share/controller_manager/cmake)
+[1.120s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.125s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.227s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.263s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.288s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.787s] -- Found joint_trajectory_controller: 4.33.0 (/opt/ros/jazzy/share/joint_trajectory_controller/cmake)
+[1.845s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[1.847s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.847s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.980s] [31mCMake Error at CMakeLists.txt:27 (find_package):
+[1.980s]   By not providing "Findjoint_state_broadcaster.cmake" in CMAKE_MODULE_PATH
+[1.981s]   this project has asked CMake to find a package configuration file provided
+[1.981s]   by "joint_state_broadcaster", but CMake did not find one.
+[1.981s] 
+[1.981s]   Could not find a package configuration file provided by
+[1.981s]   "joint_state_broadcaster" with any of the following names:
+[1.981s] 
+[1.981s]     joint_state_broadcasterConfig.cmake
+[1.981s]     joint_state_broadcaster-config.cmake
+[1.981s] 
+[1.981s]   Add the installation prefix of "joint_state_broadcaster" to
+[1.982s]   CMAKE_PREFIX_PATH or set "joint_state_broadcaster_DIR" to a directory
+[1.982s]   containing one of the above files.  If "joint_state_broadcaster" provides a
+[1.982s]   separate development package or SDK, be sure it has been installed.
+[1.982s] 
+[1.982s] [0m
+[1.982s] -- Configuring incomplete, errors occurred!
+[1.993s] Invoked command in '/home/khushi/panda_ws/build/panda_controller' returned '1': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/khushi/panda_ws/install/panda_controller

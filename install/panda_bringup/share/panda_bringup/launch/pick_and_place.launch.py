@@ -1,0 +1,1 @@
+/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_bringup/launch/pick_and_place.launch.py

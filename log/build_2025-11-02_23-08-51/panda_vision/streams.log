@@ -1,0 +1,17 @@
+[0.692s] Invoking command in '/home/khushi/panda_ws/build/panda_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2env) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/home/khushi/ros2env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2env) /home/khushi/ros2env/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build --no-deps symlink_data
+[0.951s] running develop
+[1.080s] running egg_info
+[1.093s] writing panda_vision.egg-info/PKG-INFO
+[1.093s] writing dependency_links to panda_vision.egg-info/dependency_links.txt
+[1.093s] writing entry points to panda_vision.egg-info/entry_points.txt
+[1.093s] writing requirements to panda_vision.egg-info/requires.txt
+[1.093s] writing top-level names to panda_vision.egg-info/top_level.txt
+[1.122s] reading manifest file 'panda_vision.egg-info/SOURCES.txt'
+[1.122s] writing manifest file 'panda_vision.egg-info/SOURCES.txt'
+[1.137s] running build_ext
+[1.137s] Creating /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda-vision.egg-link (link to .)
+[1.138s] Installing color_detector script to /home/khushi/panda_ws/install/panda_vision/lib/panda_vision
+[1.138s] 
+[1.138s] Installed /home/khushi/panda_ws/build/panda_vision
+[1.138s] running symlink_data
+[1.171s] Invoked command in '/home/khushi/panda_ws/build/panda_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PS1=(ros2env) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/home/khushi/ros2env/lib/python3.12/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} VIRTUAL_ENV_PROMPT=(ros2env) /home/khushi/ros2env/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build --no-deps symlink_data

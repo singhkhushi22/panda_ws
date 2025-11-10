@@ -1,0 +1,24 @@
+[0.942s] Invoking command in '/home/khushi/panda_ws/build/panda_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build --no-deps symlink_data
+[1.293s] running develop
+[1.523s] running egg_info
+[1.523s] creating panda_vision.egg-info
+[1.547s] writing panda_vision.egg-info/PKG-INFO
+[1.547s] writing dependency_links to panda_vision.egg-info/dependency_links.txt
+[1.548s] writing entry points to panda_vision.egg-info/entry_points.txt
+[1.548s] writing requirements to panda_vision.egg-info/requires.txt
+[1.548s] writing top-level names to panda_vision.egg-info/top_level.txt
+[1.548s] writing manifest file 'panda_vision.egg-info/SOURCES.txt'
+[1.593s] reading manifest file 'panda_vision.egg-info/SOURCES.txt'
+[1.594s] writing manifest file 'panda_vision.egg-info/SOURCES.txt'
+[1.619s] running build_ext
+[1.619s] Creating /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda-vision.egg-link (link to .)
+[1.620s] Installing color_detector script to /home/khushi/panda_ws/install/panda_vision/lib/panda_vision
+[1.620s] 
+[1.620s] Installed /home/khushi/panda_ws/build/panda_vision
+[1.620s] running symlink_data
+[1.621s] creating /home/khushi/panda_ws/install/panda_vision/share/ament_index
+[1.621s] creating /home/khushi/panda_ws/install/panda_vision/share/ament_index/resource_index
+[1.621s] creating /home/khushi/panda_ws/install/panda_vision/share/ament_index/resource_index/packages
+[1.621s] symbolically linking /home/khushi/panda_ws/build/panda_vision/resource/panda_vision -> /home/khushi/panda_ws/install/panda_vision/share/ament_index/resource_index/packages
+[1.621s] symbolically linking /home/khushi/panda_ws/build/panda_vision/package.xml -> /home/khushi/panda_ws/install/panda_vision/share/panda_vision
+[1.668s] Invoked command in '/home/khushi/panda_ws/build/panda_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build --no-deps symlink_data

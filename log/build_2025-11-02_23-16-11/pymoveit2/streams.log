@@ -1,0 +1,70 @@
+[0.332s] Invoking command in '/home/khushi/panda_ws/build/pymoveit2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2 -DCMAKE_INSTALL_PREFIX=/home/khushi/panda_ws/install/pymoveit2
+[0.348s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.698s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.037s] -- Configuring done (0.7s)
+[1.045s] -- Generating done (0.0s)
+[1.048s] -- Build files have been written to: /home/khushi/panda_ws/build/pymoveit2
+[1.052s] Invoked command in '/home/khushi/panda_ws/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2 -DCMAKE_INSTALL_PREFIX=/home/khushi/panda_ws/install/pymoveit2
+[1.054s] Invoking command in '/home/khushi/panda_ws/build/pymoveit2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/pymoveit2 -- -j8 -l8
+[1.149s] Built target ament_cmake_python_symlink_pymoveit2
+[1.554s] running egg_info
+[1.585s] writing pymoveit2.egg-info/PKG-INFO
+[1.586s] writing dependency_links to pymoveit2.egg-info/dependency_links.txt
+[1.586s] writing top-level names to pymoveit2.egg-info/top_level.txt
+[1.689s] reading manifest file 'pymoveit2.egg-info/SOURCES.txt'
+[1.690s] writing manifest file 'pymoveit2.egg-info/SOURCES.txt'
+[1.735s] Built target ament_cmake_python_build_pymoveit2_egg
+[1.753s] Invoked command in '/home/khushi/panda_ws/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/pymoveit2 -- -j8 -l8
+[1.755s] Invoking command in '/home/khushi/panda_ws/build/pymoveit2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/pymoveit2
+[1.773s] -- Install configuration: ""
+[1.774s] -- Execute custom install script
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/pythonpath.sh
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/pythonpath.dsv
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2-4.0.0-py3.12.egg-info/PKG-INFO
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2-4.0.0-py3.12.egg-info/SOURCES.txt
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2-4.0.0-py3.12.egg-info/dependency_links.txt
+[1.775s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2-4.0.0-py3.12.egg-info/top_level.txt
+[1.776s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/__init__.py
+[1.776s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/gripper_command.py
+[1.776s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/gripper_interface.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/moveit2.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/moveit2_gripper.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/moveit2_servo.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/__init__.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/crane_x7.py
+[1.777s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/kinova.py
+[1.778s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/lbr.py
+[1.778s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/panda.py
+[1.778s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/phantomx_pincher.py
+[1.778s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots/ur.py
+[1.779s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/utils.py
+[1.779s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_allow_collisions.py
+[1.779s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_clear_planning_scene.py
+[1.779s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_collision_mesh.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_collision_primitive.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_fk.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_gripper.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_ik.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_joint_goal.py
+[1.780s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_orientation_path_constraint.py
+[1.781s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_pose_goal.py
+[1.781s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/ex_servo.py
+[1.781s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/lib/pymoveit2/pick_and_place.py
+[1.781s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/ament_index/resource_index/package_run_dependencies/pymoveit2
+[1.781s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/ament_index/resource_index/parent_prefix_path/pymoveit2
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/ament_prefix_path.sh
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/ament_prefix_path.dsv
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/path.sh
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/environment/path.dsv
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/local_setup.bash
+[1.782s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/local_setup.sh
+[1.783s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/local_setup.zsh
+[1.783s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/local_setup.dsv
+[1.783s] -- Symlinking: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.dsv
+[1.795s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/ament_index/resource_index/packages/pymoveit2
+[1.795s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/cmake/pymoveit2Config.cmake
+[1.796s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/cmake/pymoveit2Config-version.cmake
+[1.796s] -- Up-to-date symlink: /home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.xml
+[1.860s] Listing '/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2'...
+[1.860s] Listing '/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages/pymoveit2/robots'...
+[1.875s] Invoked command in '/home/khushi/panda_ws/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/panda_ws/install/panda_vision:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/pymoveit2

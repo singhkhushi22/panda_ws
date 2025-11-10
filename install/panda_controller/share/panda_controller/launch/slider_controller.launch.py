@@ -1,0 +1,1 @@
+/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller/launch/slider_controller.launch.py

@@ -1,0 +1,471 @@
+[0.112s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.112s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71db7ae89880>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71db7ae894c0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71db7ae894c0>>, mixin_verb=('build',))
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.150s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/khushi/panda_ws'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.173s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'ros'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['cmake', 'python']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'cmake'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'python'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extensions ['python_setup_py']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot) by extension 'python_setup_py'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extensions ['ignore', 'ignore_ament_install']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extension 'ignore'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extension 'ignore_ament_install'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extensions ['colcon_pkg']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extension 'colcon_pkg'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extensions ['colcon_meta']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extension 'colcon_meta'
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extensions ['ros']
+[0.174s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_bringup) by extension 'ros'
+[0.176s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/panda_bringup' with type 'ros.ament_cmake' and name 'panda_bringup'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extension 'ignore'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extension 'ignore_ament_install'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extensions ['colcon_pkg']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extension 'colcon_pkg'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extensions ['colcon_meta']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extension 'colcon_meta'
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extensions ['ros']
+[0.176s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_controller) by extension 'ros'
+[0.177s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/panda_controller' with type 'ros.ament_cmake' and name 'panda_controller'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extensions ['ignore', 'ignore_ament_install']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extension 'ignore'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extension 'ignore_ament_install'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extensions ['colcon_pkg']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extension 'colcon_pkg'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extensions ['colcon_meta']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extension 'colcon_meta'
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extensions ['ros']
+[0.177s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_description) by extension 'ros'
+[0.179s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/panda_description' with type 'ros.ament_cmake' and name 'panda_description'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_moveit) by extension 'ros'
+[0.180s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/panda_moveit' with type 'ros.ament_cmake' and name 'panda_moveit'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extension 'ignore'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extension 'ignore_ament_install'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extensions ['colcon_pkg']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extension 'colcon_pkg'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extensions ['colcon_meta']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extension 'colcon_meta'
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extensions ['ros']
+[0.180s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/panda_vision) by extension 'ros'
+[0.181s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/panda_vision' with type 'ros.ament_python' and name 'panda_vision'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extensions ['ignore', 'ignore_ament_install']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extension 'ignore'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extension 'ignore_ament_install'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extensions ['colcon_pkg']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extension 'colcon_pkg'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extensions ['colcon_meta']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extension 'colcon_meta'
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extensions ['ros']
+[0.181s] Level 1:colcon.colcon_core.package_identification:_identify(src/Franka_Panda_Color_Sorting_Robot/pymoveit2) by extension 'ros'
+[0.181s] DEBUG:colcon.colcon_core.package_identification:Package 'src/Franka_Panda_Color_Sorting_Robot/pymoveit2' with type 'ros.ament_cmake' and name 'pymoveit2'
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.181s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.199s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.199s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.200s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/khushi/joy_ws/install
+[0.202s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 385 installed packages in /opt/ros/jazzy
+[0.202s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_target' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.237s] DEBUG:colcon.colcon_core.verb:Building package 'panda_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/panda_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/panda_description', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_description', 'symlink_install': False, 'test_result_base': None}
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_target' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_clean_cache' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_clean_first' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'cmake_force_configure' from command line to 'False'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'ament_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'catkin_cmake_args' from command line to 'None'
+[0.237s] Level 5:colcon.colcon_core.verb:set package 'panda_vision' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.237s] DEBUG:colcon.colcon_core.verb:Building package 'panda_vision' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/panda_vision', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/panda_vision', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision', 'symlink_install': False, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'pymoveit2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'pymoveit2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/pymoveit2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/pymoveit2', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2', 'symlink_install': False, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'panda_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/panda_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/panda_controller', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller', 'symlink_install': False, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_moveit' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'panda_moveit' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/panda_moveit', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/panda_moveit', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_moveit', 'symlink_install': False, 'test_result_base': None}
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_target' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[0.238s] Level 5:colcon.colcon_core.verb:set package 'panda_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.238s] DEBUG:colcon.colcon_core.verb:Building package 'panda_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/khushi/panda_ws/build/panda_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/khushi/panda_ws/install/panda_bringup', 'merge_install': False, 'path': '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_bringup', 'symlink_install': False, 'test_result_base': None}
+[0.239s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.239s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.240s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_description' with build type 'ament_cmake'
+[0.240s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_description'
+[0.242s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.242s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.242s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.245s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision' with build type 'ament_python'
+[0.245s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_vision', 'ament_prefix_path')
+[0.245s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.ps1'
+[0.246s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.dsv'
+[0.246s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/ament_prefix_path.sh'
+[0.247s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.247s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.249s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2' with build type 'ament_cmake'
+[0.249s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2'
+[0.249s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.249s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_description -- -j8 -l8
+[0.407s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision'
+[0.407s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.407s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.411s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_description -- -j8 -l8
+[0.418s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_description
+[0.420s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/pymoveit2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/pymoveit2 -- -j8 -l8
+[0.448s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_description)
+[0.448s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_description
+[0.451s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description' for CMake module files
+[0.451s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description' for CMake config files
+[0.452s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_description', 'cmake_prefix_path')
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.ps1'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.dsv'
+[0.453s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.sh'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/bin'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/lib/pkgconfig/panda_description.pc'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/lib/python3.12/site-packages'
+[0.453s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/bin'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.ps1'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.dsv'
+[0.454s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.sh'
+[0.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.bash'
+[0.455s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.zsh'
+[0.456s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_description/share/colcon-core/packages/panda_description)
+[0.456s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_description)
+[0.457s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description' for CMake module files
+[0.457s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description' for CMake config files
+[0.457s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_description', 'cmake_prefix_path')
+[0.457s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.ps1'
+[0.457s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.dsv'
+[0.458s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_description/share/panda_description/hook/cmake_prefix_path.sh'
+[0.458s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/bin'
+[0.458s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/lib/pkgconfig/panda_description.pc'
+[0.458s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/lib/python3.12/site-packages'
+[0.458s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_description/bin'
+[0.459s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.ps1'
+[0.459s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.dsv'
+[0.459s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.sh'
+[0.459s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.bash'
+[0.460s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_description/share/panda_description/package.zsh'
+[0.460s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_description/share/colcon-core/packages/panda_description)
+[0.460s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller' with build type 'ament_cmake'
+[0.460s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_controller'
+[0.460s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.460s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.464s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_moveit' with build type 'ament_cmake'
+[0.464s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_moveit'
+[0.465s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.465s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.472s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_controller -- -j8 -l8
+[0.476s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_moveit': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_moveit -- -j8 -l8
+[0.509s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_moveit' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_moveit -- -j8 -l8
+[0.510s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_moveit': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_moveit
+[0.533s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_moveit)
+[0.534s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit' for CMake module files
+[0.534s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_moveit' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_moveit
+[0.534s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit' for CMake config files
+[0.535s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_moveit', 'cmake_prefix_path')
+[0.535s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.ps1'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.dsv'
+[0.536s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.sh'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/bin'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/lib/pkgconfig/panda_moveit.pc'
+[0.537s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/lib/python3.12/site-packages'
+[0.538s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/bin'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.ps1'
+[0.538s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.dsv'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.sh'
+[0.539s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.bash'
+[0.540s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.zsh'
+[0.540s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_moveit/share/colcon-core/packages/panda_moveit)
+[0.541s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_moveit)
+[0.541s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit' for CMake module files
+[0.541s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit' for CMake config files
+[0.542s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_moveit', 'cmake_prefix_path')
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.ps1'
+[0.542s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.dsv'
+[0.543s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/hook/cmake_prefix_path.sh'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/bin'
+[0.543s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/lib/pkgconfig/panda_moveit.pc'
+[0.544s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/lib/python3.12/site-packages'
+[0.544s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_moveit/bin'
+[0.544s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.ps1'
+[0.545s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.dsv'
+[0.545s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.sh'
+[0.546s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.bash'
+[0.546s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_moveit/share/panda_moveit/package.zsh'
+[0.547s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_moveit/share/colcon-core/packages/panda_moveit)
+[0.750s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/pymoveit2 -- -j8 -l8
+[0.751s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/pymoveit2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/pymoveit2
+[0.807s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pymoveit2)
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2' for CMake module files
+[0.807s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/pymoveit2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/pymoveit2
+[0.808s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2' for CMake config files
+[0.808s] Level 1:colcon.colcon_core.shell:create_environment_hook('pymoveit2', 'cmake_prefix_path')
+[0.809s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.ps1'
+[0.809s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.dsv'
+[0.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.sh'
+[0.810s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib'
+[0.810s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/bin'
+[0.810s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib/pkgconfig/pymoveit2.pc'
+[0.811s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages'
+[0.811s] Level 1:colcon.colcon_core.shell:create_environment_hook('pymoveit2', 'pythonpath')
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.ps1'
+[0.811s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.dsv'
+[0.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.sh'
+[0.812s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/bin'
+[0.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.ps1'
+[0.813s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.dsv'
+[0.813s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.sh'
+[0.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.bash'
+[0.814s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.zsh'
+[0.814s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/pymoveit2/share/colcon-core/packages/pymoveit2)
+[0.815s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pymoveit2)
+[0.815s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2' for CMake module files
+[0.815s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2' for CMake config files
+[0.816s] Level 1:colcon.colcon_core.shell:create_environment_hook('pymoveit2', 'cmake_prefix_path')
+[0.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.ps1'
+[0.816s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.dsv'
+[0.816s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/cmake_prefix_path.sh'
+[0.817s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib'
+[0.817s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/bin'
+[0.817s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib/pkgconfig/pymoveit2.pc'
+[0.817s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages'
+[0.817s] Level 1:colcon.colcon_core.shell:create_environment_hook('pymoveit2', 'pythonpath')
+[0.817s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.ps1'
+[0.818s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.dsv'
+[0.818s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/hook/pythonpath.sh'
+[0.818s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/pymoveit2/bin'
+[0.819s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.ps1'
+[0.819s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.dsv'
+[0.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.sh'
+[0.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.bash'
+[0.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/pymoveit2/share/pymoveit2/package.zsh'
+[0.821s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/pymoveit2/share/colcon-core/packages/pymoveit2)
+[0.832s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_controller -- -j8 -l8
+[0.833s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_controller': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_controller
+[0.885s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_controller)
+[0.885s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller' for CMake module files
+[0.886s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_controller' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_controller
+[0.886s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller' for CMake config files
+[0.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'cmake_prefix_path')
+[0.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.ps1'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.dsv'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.sh'
+[0.887s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib'
+[0.887s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/bin'
+[0.887s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib/pkgconfig/panda_controller.pc'
+[0.888s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages'
+[0.888s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'pythonpath')
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.ps1'
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.dsv'
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.sh'
+[0.889s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/bin'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.ps1'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.dsv'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.sh'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.bash'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.zsh'
+[0.890s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_controller/share/colcon-core/packages/panda_controller)
+[0.890s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_controller)
+[0.890s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller' for CMake module files
+[0.891s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller' for CMake config files
+[0.891s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'cmake_prefix_path')
+[0.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.ps1'
+[0.891s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.dsv'
+[0.891s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/cmake_prefix_path.sh'
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib'
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/bin'
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib/pkgconfig/panda_controller.pc'
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages'
+[0.892s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_controller', 'pythonpath')
+[0.892s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.ps1'
+[0.892s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.dsv'
+[0.893s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/hook/pythonpath.sh'
+[0.893s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_controller/bin'
+[0.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.ps1'
+[0.894s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.dsv'
+[0.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.sh'
+[0.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.bash'
+[0.894s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_controller/share/panda_controller/package.zsh'
+[0.895s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_controller/share/colcon-core/packages/panda_controller)
+[1.022s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/panda_vision build --build-base /home/khushi/panda_ws/build/panda_vision/build install --record /home/khushi/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data
+[1.436s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision' for CMake module files
+[1.436s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/panda_vision build --build-base /home/khushi/panda_ws/build/panda_vision/build install --record /home/khushi/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision' for CMake config files
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision/lib'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision/bin'
+[1.437s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision/lib/pkgconfig/panda_vision.pc'
+[1.438s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages'
+[1.438s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_vision', 'pythonpath')
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.ps1'
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.dsv'
+[1.438s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/hook/pythonpath.sh'
+[1.439s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_vision/bin'
+[1.439s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_vision)
+[1.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/package.ps1'
+[1.439s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/package.dsv'
+[1.439s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/package.sh'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/package.bash'
+[1.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_vision/share/panda_vision/package.zsh'
+[1.440s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_vision/share/colcon-core/packages/panda_vision)
+[1.440s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_bringup' with build type 'ament_cmake'
+[1.440s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_bringup'
+[1.440s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.440s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.450s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_bringup': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_vision:/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages:/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_bringup -- -j8 -l8
+[1.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_bringup' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_vision:/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages:/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/khushi/panda_ws/build/panda_bringup -- -j8 -l8
+[1.479s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/khushi/panda_ws/build/panda_bringup': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_vision:/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages:/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_bringup
+[1.495s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_bringup)
+[1.495s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup' for CMake module files
+[1.496s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/khushi/panda_ws/build/panda_bringup' returned '0': AMENT_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_vision:/home/khushi/panda_ws/install/panda_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/khushi/panda_ws/install/panda_moveit:/home/khushi/panda_ws/install/panda_controller:/home/khushi/panda_ws/install/pymoveit2:/home/khushi/panda_ws/install/panda_description:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/khushi/joy_ws/install/joy_controller:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/install/panda_controller/lib/python3.12/site-packages:/home/khushi/panda_ws/install/pymoveit2/lib/python3.12/site-packages:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/khushi/panda_ws/build/panda_bringup
+[1.496s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup' for CMake config files
+[1.496s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_bringup', 'cmake_prefix_path')
+[1.496s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.ps1'
+[1.497s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.dsv'
+[1.497s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.sh'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/bin'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/lib/pkgconfig/panda_bringup.pc'
+[1.497s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/lib/python3.12/site-packages'
+[1.498s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/bin'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.ps1'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.dsv'
+[1.498s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.sh'
+[1.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.bash'
+[1.499s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.zsh'
+[1.499s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_bringup/share/colcon-core/packages/panda_bringup)
+[1.499s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(panda_bringup)
+[1.499s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup' for CMake module files
+[1.500s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup' for CMake config files
+[1.500s] Level 1:colcon.colcon_core.shell:create_environment_hook('panda_bringup', 'cmake_prefix_path')
+[1.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.ps1'
+[1.500s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.dsv'
+[1.500s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/hook/cmake_prefix_path.sh'
+[1.500s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/bin'
+[1.501s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/lib/pkgconfig/panda_bringup.pc'
+[1.501s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/lib/python3.12/site-packages'
+[1.501s] Level 1:colcon.colcon_core.environment:checking '/home/khushi/panda_ws/install/panda_bringup/bin'
+[1.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.ps1'
+[1.501s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.dsv'
+[1.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.sh'
+[1.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.bash'
+[1.502s] INFO:colcon.colcon_core.shell:Creating package script '/home/khushi/panda_ws/install/panda_bringup/share/panda_bringup/package.zsh'
+[1.502s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/khushi/panda_ws/install/panda_bringup/share/colcon-core/packages/panda_bringup)
+[1.502s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.503s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.503s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.503s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.509s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.510s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.510s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.520s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.520s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/khushi/panda_ws/install/local_setup.ps1'
+[1.521s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/khushi/panda_ws/install/_local_setup_util_ps1.py'
+[1.522s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/khushi/panda_ws/install/setup.ps1'
+[1.523s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/khushi/panda_ws/install/local_setup.sh'
+[1.523s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/khushi/panda_ws/install/_local_setup_util_sh.py'
+[1.523s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/khushi/panda_ws/install/setup.sh'
+[1.524s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/khushi/panda_ws/install/local_setup.bash'
+[1.524s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/khushi/panda_ws/install/setup.bash'
+[1.525s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/khushi/panda_ws/install/local_setup.zsh'
+[1.526s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/khushi/panda_ws/install/setup.zsh'

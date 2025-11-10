@@ -1,0 +1,36 @@
+[1.610s] Invoking command in '/home/khushi/panda_ws/build/panda_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build
+[2.095s] running develop
+[2.393s] Removing /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda-vision.egg-link (link to .)
+[2.452s] Invoked command in '/home/khushi/panda_ws/build/panda_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/khushi/panda_ws/build/panda_vision/build
+[2.453s] Invoking command in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/panda_vision build --build-base /home/khushi/panda_ws/build/panda_vision/build install --record /home/khushi/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data --force
+[2.952s] running egg_info
+[3.027s] writing ../../../build/panda_vision/panda_vision.egg-info/PKG-INFO
+[3.028s] writing dependency_links to ../../../build/panda_vision/panda_vision.egg-info/dependency_links.txt
+[3.029s] writing entry points to ../../../build/panda_vision/panda_vision.egg-info/entry_points.txt
+[3.029s] writing requirements to ../../../build/panda_vision/panda_vision.egg-info/requires.txt
+[3.030s] writing top-level names to ../../../build/panda_vision/panda_vision.egg-info/top_level.txt
+[3.183s] reading manifest file '../../../build/panda_vision/panda_vision.egg-info/SOURCES.txt'
+[3.186s] writing manifest file '../../../build/panda_vision/panda_vision.egg-info/SOURCES.txt'
+[3.187s] running build
+[3.187s] running build_py
+[3.188s] creating /home/khushi/panda_ws/build/panda_vision/build
+[3.188s] creating /home/khushi/panda_ws/build/panda_vision/build/lib
+[3.189s] creating /home/khushi/panda_ws/build/panda_vision/build/lib/panda_vision
+[3.189s] copying panda_vision/color_detector.py -> /home/khushi/panda_ws/build/panda_vision/build/lib/panda_vision
+[3.190s] copying panda_vision/__init__.py -> /home/khushi/panda_ws/build/panda_vision/build/lib/panda_vision
+[3.191s] running install
+[3.222s] running install_lib
+[3.287s] creating /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision
+[3.287s] copying /home/khushi/panda_ws/build/panda_vision/build/lib/panda_vision/color_detector.py -> /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision
+[3.287s] copying /home/khushi/panda_ws/build/panda_vision/build/lib/panda_vision/__init__.py -> /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision
+[3.288s] byte-compiling /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision/color_detector.py to color_detector.cpython-312.pyc
+[3.292s] byte-compiling /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision/__init__.py to __init__.cpython-312.pyc
+[3.293s] running install_data
+[3.293s] copying resource/panda_vision -> /home/khushi/panda_ws/install/panda_vision/share/ament_index/resource_index/packages
+[3.294s] copying package.xml -> /home/khushi/panda_ws/install/panda_vision/share/panda_vision
+[3.294s] running install_egg_info
+[3.370s] Copying ../../../build/panda_vision/panda_vision.egg-info to /home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages/panda_vision-0.0.0-py3.12.egg-info
+[3.373s] running install_scripts
+[4.027s] Installing color_detector script to /home/khushi/panda_ws/install/panda_vision/lib/panda_vision
+[4.029s] writing list of installed files to '/home/khushi/panda_ws/build/panda_vision/install.log'
+[4.117s] Invoked command in '/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/panda_vision' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/khushi/panda_ws/build/panda_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/khushi/panda_ws/install/panda_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/panda_vision build --build-base /home/khushi/panda_ws/build/panda_vision/build install --record /home/khushi/panda_ws/build/panda_vision/install.log --single-version-externally-managed install_data --force

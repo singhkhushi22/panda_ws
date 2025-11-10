@@ -1,0 +1,1 @@
+/home/khushi/panda_ws/src/Franka_Panda_Color_Sorting_Robot/pymoveit2/examples/ex_clear_planning_scene.py

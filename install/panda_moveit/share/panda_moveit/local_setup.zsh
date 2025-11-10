@@ -1,0 +1,1 @@
+/home/khushi/panda_ws/build/panda_moveit/ament_cmake_environment_hooks/local_setup.zsh
